@@ -1,0 +1,9 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+cryptography==44.0.0
+pyHanko==0.25.1
+pyhanko-certvalidator==0.26.5
+reportlab==4.2.5
+pypdf==5.1.0
+python-dotenv==1.0.1
